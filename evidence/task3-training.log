@@ -1,0 +1,41 @@
+clean test windows: 3384 of 3968
+
+== training lstm (51525 parameters) ==
+epoch 01 train=0.2601 val=0.0873 lr=2.0e-03 max_grad_norm=0.99 time=12.0s
+epoch 02 train=0.0868 val=0.0863 lr=2.0e-03 max_grad_norm=0.17 time=13.3s
+epoch 03 train=0.0857 val=0.0858 lr=2.0e-03 max_grad_norm=0.15 time=11.7s
+epoch 04 train=0.0851 val=0.0855 lr=2.0e-03 max_grad_norm=0.19 time=11.5s
+epoch 05 train=0.0843 val=0.0849 lr=2.0e-03 max_grad_norm=0.15 time=11.6s
+epoch 06 train=0.0841 val=0.0895 lr=2.0e-03 max_grad_norm=0.22 time=11.6s
+epoch 07 train=0.0837 val=0.0842 lr=2.0e-03 max_grad_norm=0.19 time=13.5s
+epoch 08 train=0.0834 val=0.0854 lr=2.0e-03 max_grad_norm=0.23 time=11.4s
+epoch 09 train=0.0836 val=0.0840 lr=2.0e-03 max_grad_norm=0.25 time=11.4s
+epoch 10 train=0.0834 val=0.0854 lr=2.0e-03 max_grad_norm=0.21 time=11.3s
+epoch 11 train=0.0833 val=0.0837 lr=2.0e-03 max_grad_norm=0.25 time=11.3s
+epoch 12 train=0.0830 val=0.0848 lr=2.0e-03 max_grad_norm=0.22 time=14.6s
+epoch 13 train=0.0830 val=0.0840 lr=1.0e-03 max_grad_norm=0.26 time=11.6s
+epoch 14 train=0.0826 val=0.0835 lr=1.0e-03 max_grad_norm=0.20 time=11.6s
+epoch 15 train=0.0823 val=0.0833 lr=1.0e-03 max_grad_norm=0.17 time=11.7s
+
+== training gru (38725 parameters) ==
+epoch 01 train=0.1947 val=0.0905 lr=2.0e-03 max_grad_norm=1.32 time=11.8s
+epoch 02 train=0.0884 val=0.0857 lr=2.0e-03 max_grad_norm=0.14 time=13.4s
+epoch 03 train=0.0850 val=0.0842 lr=2.0e-03 max_grad_norm=0.15 time=11.8s
+epoch 04 train=0.0833 val=0.0834 lr=2.0e-03 max_grad_norm=0.19 time=11.6s
+epoch 05 train=0.0826 val=0.0843 lr=2.0e-03 max_grad_norm=0.14 time=11.3s
+epoch 06 train=0.0831 val=0.0830 lr=2.0e-03 max_grad_norm=0.27 time=11.4s
+epoch 07 train=0.0823 val=0.0850 lr=2.0e-03 max_grad_norm=0.18 time=12.2s
+epoch 08 train=0.0824 val=0.0831 lr=1.0e-03 max_grad_norm=0.19 time=11.4s
+epoch 09 train=0.0819 val=0.0836 lr=1.0e-03 max_grad_norm=0.15 time=11.6s
+epoch 10 train=0.0819 val=0.0826 lr=1.0e-03 max_grad_norm=0.16 time=11.4s
+epoch 11 train=0.0818 val=0.0824 lr=1.0e-03 max_grad_norm=0.20 time=11.3s
+epoch 12 train=0.0821 val=0.0826 lr=1.0e-03 max_grad_norm=0.18 time=13.0s
+epoch 13 train=0.0819 val=0.0827 lr=5.0e-04 max_grad_norm=0.18 time=11.3s
+epoch 14 train=0.0815 val=0.0825 lr=5.0e-04 max_grad_norm=0.15 time=11.3s
+epoch 15 train=0.0816 val=0.0824 lr=5.0e-04 max_grad_norm=0.13 time=11.3s
+
+model         params   MAE ms  per-step MAE
+persistence        0     5.41  [5.456999778747559, 5.389999866485596, 5.422999858856201, 5.3520002365112305, 5.431000232696533]
+lstm           51525     3.85  [3.8580000400543213, 3.859999895095825, 3.8440001010894775, 3.8399999141693115, 3.8389999866485596]
+gru            38725     3.83  [3.8359999656677246, 3.8369998931884766, 3.8329999446868896, 3.822999954223633, 3.825000047683716]
+saved reports/forecast.json

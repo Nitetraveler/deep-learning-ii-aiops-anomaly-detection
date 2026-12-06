@@ -1,0 +1,12 @@
+/home/ubuntu/dl2-lab/.venv/lib/python3.12/site-packages/torch/onnx/symbolic_opset9.py:4661: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  warnings.warn(
+ONNX model is valid; ops: ['Add', 'Concat', 'Constant', 'ConstantOfShape', 'Expand', 'Gather', 'Gemm', 'LSTM', 'MatMul', 'Shape', 'Squeeze', 'Tile', 'Transpose', 'Unsqueeze']
+max |reconstruction diff| = 5.96e-07
+max |score diff| = 1.91e-06
+ONNX Runtime batch of 512 windows: 56.6 ms
+PASS: Dynamic batch size 1
+PASS: Dynamic batch size 8
+PASS: Dynamic batch size 64
+PASS: Dynamic batch size 512
+PASS: ONNX parity verified
+copied artefacts to serve/

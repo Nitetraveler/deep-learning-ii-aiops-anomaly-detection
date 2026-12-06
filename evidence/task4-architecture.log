@@ -1,0 +1,5 @@
+PASS: Autoencoder output shape: (8, 60, 4)
+Parameters: 11924
+PASS: Last-five-step MSE scoring
+PASS: Percentile threshold calibration
+PASS: Alert episode detection

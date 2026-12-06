@@ -1,0 +1,158 @@
+[
+  {
+    "name": "latency_spike",
+    "path": "challenge/payloads/latency_spike.json",
+    "label": 1,
+    "end_row": 16419
+  },
+  {
+    "name": "cpu_saturation",
+    "path": "challenge/payloads/cpu_saturation.json",
+    "label": 1,
+    "end_row": 16929
+  },
+  {
+    "name": "error_burst",
+    "path": "challenge/payloads/error_burst.json",
+    "label": 1,
+    "end_row": 17514
+  },
+  {
+    "name": "memory_leak",
+    "path": "challenge/payloads/memory_leak.json",
+    "label": 1,
+    "end_row": 18259
+  },
+  {
+    "name": "latency_shift",
+    "path": "challenge/payloads/latency_shift.json",
+    "label": 1,
+    "end_row": 18944
+  },
+  {
+    "name": "cpu_latency_decouple",
+    "path": "challenge/payloads/cpu_latency_decouple.json",
+    "label": 1,
+    "end_row": 19529
+  },
+  {
+    "name": "normal_01",
+    "path": "challenge/payloads/normal_01.json",
+    "label": 0,
+    "end_row": 19284
+  },
+  {
+    "name": "normal_02",
+    "path": "challenge/payloads/normal_02.json",
+    "label": 0,
+    "end_row": 19101
+  },
+  {
+    "name": "normal_03",
+    "path": "challenge/payloads/normal_03.json",
+    "label": 0,
+    "end_row": 17041
+  },
+  {
+    "name": "normal_04",
+    "path": "challenge/payloads/normal_04.json",
+    "label": 0,
+    "end_row": 20068
+  },
+  {
+    "name": "normal_05",
+    "path": "challenge/payloads/normal_05.json",
+    "label": 0,
+    "end_row": 19611
+  },
+  {
+    "name": "normal_06",
+    "path": "challenge/payloads/normal_06.json",
+    "label": 0,
+    "end_row": 19249
+  },
+  {
+    "name": "normal_07",
+    "path": "challenge/payloads/normal_07.json",
+    "label": 0,
+    "end_row": 16703
+  },
+  {
+    "name": "normal_08",
+    "path": "challenge/payloads/normal_08.json",
+    "label": 0,
+    "end_row": 16569
+  },
+  {
+    "name": "normal_09",
+    "path": "challenge/payloads/normal_09.json",
+    "label": 0,
+    "end_row": 18774
+  },
+  {
+    "name": "normal_10",
+    "path": "challenge/payloads/normal_10.json",
+    "label": 0,
+    "end_row": 18182
+  },
+  {
+    "name": "normal_11",
+    "path": "challenge/payloads/normal_11.json",
+    "label": 0,
+    "end_row": 17902
+  },
+  {
+    "name": "normal_12",
+    "path": "challenge/payloads/normal_12.json",
+    "label": 0,
+    "end_row": 16558
+  },
+  {
+    "name": "normal_13",
+    "path": "challenge/payloads/normal_13.json",
+    "label": 0,
+    "end_row": 17968
+  },
+  {
+    "name": "normal_14",
+    "path": "challenge/payloads/normal_14.json",
+    "label": 0,
+    "end_row": 19664
+  },
+  {
+    "name": "normal_15",
+    "path": "challenge/payloads/normal_15.json",
+    "label": 0,
+    "end_row": 16587
+  },
+  {
+    "name": "normal_16",
+    "path": "challenge/payloads/normal_16.json",
+    "label": 0,
+    "end_row": 19162
+  },
+  {
+    "name": "normal_17",
+    "path": "challenge/payloads/normal_17.json",
+    "label": 0,
+    "end_row": 19336
+  },
+  {
+    "name": "normal_18",
+    "path": "challenge/payloads/normal_18.json",
+    "label": 0,
+    "end_row": 17922
+  },
+  {
+    "name": "normal_19",
+    "path": "challenge/payloads/normal_19.json",
+    "label": 0,
+    "end_row": 19027
+  },
+  {
+    "name": "normal_20",
+    "path": "challenge/payloads/normal_20.json",
+    "label": 0,
+    "end_row": 18343
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "version": "1.1",
+  "window": 60,
+  "features": [
+    "cpu_pct",
+    "mem_pct",
+    "latency_ms",
+    "error_rate"
+  ],
+  "hidden": 16,
+  "latent": 8,
+  "lr": 0.0039041725427712065,
+  "last_k": 5,
+  "q": 99.9,
+  "threshold": 0.21919076025488002,
+  "selected_trial": 9,
+  "parameters": 3276
+}

@@ -1,0 +1,17 @@
+Metric                            v1.0        v1.1
+precision                       0.5888      0.6596
+recall                          0.8950      0.9400
+f1                              0.7103      0.7753
+events_detected                 6.0000      6.0000
+false_alarm_episodes           11.0000     12.0000
+
+========== INCIDENT RESULTS ==========
+latency_spike detected= True delay= 0 score= 23.0298
+cpu_saturation detected= True delay= 0 score= 8.3623
+error_burst detected= True delay= 0 score= 41.8979
+memory_leak detected= True delay= 12 score= 3.9611
+latency_shift detected= True delay= 0 score= 1.4415
+cpu_latency_decouple detected= True delay= 0 score= 1.2519
+
+Candidate acceptance: FAIL
+PASS: Final evaluation evidence preserved

@@ -1,0 +1,5 @@
+PASS: LSTMForecaster: 51525 parameters
+PASS: Output shape: (8, 5)
+PASS: GRUForecaster: 38725 parameters
+PASS: Output shape: (8, 5)
+PASS: Both forecast architectures verified

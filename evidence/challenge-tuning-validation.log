@@ -1,0 +1,7 @@
+PASS: All 12 trials completed
+PASS: Full required search space
+PASS: Eight-epoch trial limit
+Best trial: 9
+Best objective: 0.8730769230769231
+Best configuration: {'hidden': 16, 'latent': 8, 'lr': 0.0039041725427712065, 'last_k': 5, 'q': 99.9}
+Validation metrics: {'events_detected': 6, 'false_alarm_episodes': 1, 'incident_f1': 0.9230769230769231, 'threshold': 0.23277005064489517, 'epochs_cap': 8}

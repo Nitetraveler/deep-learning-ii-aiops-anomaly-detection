@@ -1,0 +1,48 @@
+{
+  "threshold": 0.16755074858665467,
+  "q": 99.0,
+  "precision": 0.5603715170278638,
+  "recall": 0.905,
+  "f1": 0.6921606118546845,
+  "events_detected": 6,
+  "events_total": 6,
+  "false_alarm_episodes": 21,
+  "per_event": [
+    {
+      "type": "latency_spike",
+      "detected": true,
+      "delay_min": 0,
+      "max_score": 21.468036651611328
+    },
+    {
+      "type": "cpu_saturation",
+      "detected": true,
+      "delay_min": 0,
+      "max_score": 6.88351583480835
+    },
+    {
+      "type": "error_burst",
+      "detected": true,
+      "delay_min": 0,
+      "max_score": 45.01491165161133
+    },
+    {
+      "type": "memory_leak",
+      "detected": true,
+      "delay_min": 8,
+      "max_score": 3.6721081733703613
+    },
+    {
+      "type": "latency_shift",
+      "detected": true,
+      "delay_min": 0,
+      "max_score": 1.5044149160385132
+    },
+    {
+      "type": "cpu_latency_decouple",
+      "detected": true,
+      "delay_min": 0,
+      "max_score": 1.1807010173797607
+    }
+  ]
+}

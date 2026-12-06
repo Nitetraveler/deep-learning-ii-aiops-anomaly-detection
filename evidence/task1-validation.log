@@ -1,0 +1,20 @@
+PASS: Metric rows: 20160
+PASS: Anomalous metric points: 200
+PASS: Labelled incidents: 6
+PASS: Raw log lines: 35691
+PASS: ERROR log lines: 144
+PASS: Total sessions: 3000
+PASS: Anomalous sessions: 240
+PASS: All raw events preserved
+PASS: Sequences identical to ground truth
+PASS: Parser accuracy: 100%
+
+kind
+auth_failure      48
+checksum          48
+disk_error        48
+normal          2760
+out_of_order      48
+timeout           48
+
+Task 1 OK

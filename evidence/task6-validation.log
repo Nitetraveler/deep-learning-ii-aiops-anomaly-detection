@@ -1,0 +1,26 @@
+Metric                        DeepLog    Transformer
+precision                      1.0000         1.0000
+recall                         1.0000         1.0000
+f1                             1.0000         1.0000
+
+========== RECALL BY ANOMALY KIND ==========
+auth_failure                    1.000          1.000
+checksum                        1.000          1.000
+disk_error                      1.000          1.000
+out_of_order                    1.000          1.000
+timeout                         1.000          1.000
+
+DEEPLOG confusion matrix:
+[[556   0]
+ [  0  44]]
+
+TRANSFORMER confusion matrix:
+[[556   0]
+ [  0  44]]
+
+PASS: DeepLog F1: 1.0
+PASS: Transformer F1: 1.0
+PASS: Mask invariance: 0.0
+PASS: Both model checkpoints preserved
+PASS: All test predictions preserved
+Task 6 OK

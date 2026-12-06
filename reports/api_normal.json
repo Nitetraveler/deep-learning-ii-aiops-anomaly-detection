@@ -1,0 +1,1 @@
+{"score":0.064672,"threshold":0.17842,"anomaly":false,"top_feature":"error_rate","per_feature_error":{"cpu_pct":0.029047,"mem_pct":0.05422,"latency_ms":0.081622,"error_rate":0.0938},"inference_ms":0.521}

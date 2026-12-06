@@ -1,0 +1,12 @@
+PASS  Task 1: telemetry generated and logs parsed exactly
+PASS  Task 2: make_windows correct, scaler fitted on train only
+PASS  Task 3: LSTM and GRU beat persistence, GRU has 38725 params
+PASS  Task 4: LSTM-AE detects >= 4/6 incidents, config saved
+PASS  Task 5: DeepLog test F1 >= 0.80
+PASS  Task 6: Transformer test F1 >= 0.90 and mask invariant
+PASS  Task 7: ONNX export valid with PyTorch parity
+PASS  Task 7: scorer container running and healthy
+PASS  Task 7: API flags spike/errors, passes normal
+PASS  Task 7: API rejects malformed window with 422
+
+10/10 checks passed

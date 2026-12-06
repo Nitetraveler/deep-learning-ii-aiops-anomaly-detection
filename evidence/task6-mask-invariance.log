@@ -1,0 +1,8 @@
+PASS: Transformer parameters: 19138
+Original padded length: 48
+Longest actual session: 19
+WITHOUT mask, diff: 0.3715384900569916
+WITH    mask, diff: 0.0
+PASS: Unmasked failure reproduced
+PASS: Masked invariance verified
+PASS: Both original TODOs completed

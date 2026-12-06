@@ -1,0 +1,28 @@
+normal train sessions: 1648 -> 21266 pairs | val pairs: 7122
+DeepLog parameters: 55406
+epoch 01 train=1.3243 val=0.8717 lr=3.0e-03 max_grad_norm=0.89 time=5.2s
+epoch 02 train=0.8149 val=0.7785 lr=3.0e-03 max_grad_norm=4.67 time=1.4s
+epoch 03 train=0.7798 val=0.7740 lr=3.0e-03 max_grad_norm=1.37 time=1.4s
+epoch 04 train=0.7743 val=0.7700 lr=3.0e-03 max_grad_norm=1.11 time=1.5s
+epoch 05 train=0.7712 val=0.7651 lr=3.0e-03 max_grad_norm=0.79 time=1.4s
+epoch 06 train=0.7696 val=0.7654 lr=3.0e-03 max_grad_norm=1.27 time=1.6s
+epoch 07 train=0.7675 val=0.7635 lr=3.0e-03 max_grad_norm=1.17 time=3.0s
+epoch 08 train=0.7671 val=0.7640 lr=3.0e-03 max_grad_norm=1.05 time=1.4s
+epoch 09 train=0.7657 val=0.7616 lr=3.0e-03 max_grad_norm=0.92 time=1.4s
+epoch 10 train=0.7635 val=0.7586 lr=3.0e-03 max_grad_norm=1.21 time=1.4s
+epoch 11 train=0.7633 val=0.7603 lr=3.0e-03 max_grad_norm=1.60 time=1.6s
+epoch 12 train=0.7616 val=0.7573 lr=3.0e-03 max_grad_norm=1.09 time=1.4s
+
+ k   prec    rec     f1   (validation, all sessions)
+ 1  0.073  1.000  0.137
+ 2  0.074  1.000  0.137
+ 3  0.147  1.000  0.256
+ 4  0.657  1.000  0.793
+ 5  1.000  1.000  1.000
+ 6  1.000  0.955  0.977
+ 7  1.000  0.727  0.842
+ 8  1.000  0.727  0.842
+ 9  1.000  0.432  0.603
+best k on validation: 5
+TEST  k=5 precision=1.000 recall=1.000 f1=1.000
+recall by anomaly kind: {'auth_failure': 1.0, 'checksum': 1.0, 'disk_error': 1.0, 'out_of_order': 1.0, 'timeout': 1.0} | false-positive rate on normal: 0.000

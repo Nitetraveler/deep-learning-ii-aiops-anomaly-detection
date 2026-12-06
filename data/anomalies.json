@@ -1,0 +1,32 @@
+[
+  {
+    "type": "latency_spike",
+    "start": 16400,
+    "duration": 20
+  },
+  {
+    "type": "cpu_saturation",
+    "start": 16900,
+    "duration": 30
+  },
+  {
+    "type": "error_burst",
+    "start": 17500,
+    "duration": 15
+  },
+  {
+    "type": "memory_leak",
+    "start": 18200,
+    "duration": 60
+  },
+  {
+    "type": "latency_shift",
+    "start": 18900,
+    "duration": 45
+  },
+  {
+    "type": "cpu_latency_decouple",
+    "start": 19500,
+    "duration": 30
+  }
+]

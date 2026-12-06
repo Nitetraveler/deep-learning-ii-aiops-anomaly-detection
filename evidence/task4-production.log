@@ -1,0 +1,16 @@
+autoencoder parameters: 11924
+Reusing frozen trained model
+
+val score median=0.0687 threshold (p99.5 of val)=0.1784
+point-wise precision=0.589 recall=0.895 f1=0.710
+
+incident                 start  dur  detected  delay_min  max_score
+latency_spike            16400   20  yes               0     21.468
+cpu_saturation           16900   30  yes               0      6.884
+error_burst              17500   15  yes               0     45.015
+memory_leak              18200   60  yes               9      3.672
+latency_shift            18900   45  yes               0      1.504
+cpu_latency_decouple     19500   30  yes               0      1.181
+
+incidents detected: 6/6 false-alarm episodes: 11
+saved models/lstm_ae.pt models/ae_config.json reports/ae_eval.json

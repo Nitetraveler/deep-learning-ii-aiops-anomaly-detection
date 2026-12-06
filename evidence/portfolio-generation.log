@@ -1,0 +1,33 @@
+Matplotlib is building the font cache; this may take a moment.
+PASS: portfolio/01_system_architecture.png
+PASS: portfolio/02_chronological_split.png
+PASS: portfolio/03_preprocessing_pipeline.png
+PASS: portfolio/04_model_architecture.png
+PASS: portfolio/05_deployment_topology.png
+PASS: portfolio/06_telemetry_cpu_pct.png
+PASS: portfolio/07_telemetry_mem_pct.png
+PASS: portfolio/08_telemetry_latency_ms.png
+PASS: portfolio/09_telemetry_error_rate.png
+PASS: portfolio/10_incident_durations.png
+PASS: portfolio/11_forecast_mae.png
+PASS: portfolio/12_forecast_improvement.png
+PASS: portfolio/13_forecast_parameters.png
+PASS: portfolio/14_scaling_experiment.png
+PASS: portfolio/15_autoencoder_scores.png
+PASS: portfolio/16_validation_threshold.png
+PASS: portfolio/17_autoencoder_metrics.png
+PASS: portfolio/18_incident_detection_delays.png
+PASS: portfolio/19_log_model_metrics.png
+PASS: portfolio/20_deeplog_confusion_matrix.png
+PASS: portfolio/21_transformer_confusion_matrix.png
+PASS: portfolio/22_attention_masking.png
+PASS: portfolio/23_onnx_parity.png
+PASS: portfolio/24_api_latency.png
+PASS: portfolio/25_deployment_model_size.png
+PASS: portfolio/26_optuna_optimisation.png
+PASS: portfolio/27_candidate_quality.png
+PASS: portfolio/28_candidate_parameter_reduction.png
+PASS: portfolio/29_canary_latency.png
+PASS: portfolio/30_final_engineering_scorecard.png
+
+PASS: All 30 portfolio graphics generated

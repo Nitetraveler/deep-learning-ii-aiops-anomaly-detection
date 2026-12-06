@@ -1,0 +1,36 @@
+# Engineering Portfolio
+
+Author: Tariq Hussain
+
+All analytical charts use saved laboratory evidence. Architecture diagrams describe the implemented system.
+
+1. [01_system_architecture](01_system_architecture.png)
+2. [02_chronological_split](02_chronological_split.png)
+3. [03_preprocessing_pipeline](03_preprocessing_pipeline.png)
+4. [04_model_architecture](04_model_architecture.png)
+5. [05_deployment_topology](05_deployment_topology.png)
+6. [06_telemetry_cpu_pct](06_telemetry_cpu_pct.png)
+7. [07_telemetry_mem_pct](07_telemetry_mem_pct.png)
+8. [08_telemetry_latency_ms](08_telemetry_latency_ms.png)
+9. [09_telemetry_error_rate](09_telemetry_error_rate.png)
+10. [10_incident_durations](10_incident_durations.png)
+11. [11_forecast_mae](11_forecast_mae.png)
+12. [12_forecast_improvement](12_forecast_improvement.png)
+13. [13_forecast_parameters](13_forecast_parameters.png)
+14. [14_scaling_experiment](14_scaling_experiment.png)
+15. [15_autoencoder_scores](15_autoencoder_scores.png)
+16. [16_validation_threshold](16_validation_threshold.png)
+17. [17_autoencoder_metrics](17_autoencoder_metrics.png)
+18. [18_incident_detection_delays](18_incident_detection_delays.png)
+19. [19_log_model_metrics](19_log_model_metrics.png)
+20. [20_deeplog_confusion_matrix](20_deeplog_confusion_matrix.png)
+21. [21_transformer_confusion_matrix](21_transformer_confusion_matrix.png)
+22. [22_attention_masking](22_attention_masking.png)
+23. [23_onnx_parity](23_onnx_parity.png)
+24. [24_api_latency](24_api_latency.png)
+25. [25_deployment_model_size](25_deployment_model_size.png)
+26. [26_optuna_optimisation](26_optuna_optimisation.png)
+27. [27_candidate_quality](27_candidate_quality.png)
+28. [28_candidate_parameter_reduction](28_candidate_parameter_reduction.png)
+29. [29_canary_latency](29_canary_latency.png)
+30. [30_final_engineering_scorecard](30_final_engineering_scorecard.png)

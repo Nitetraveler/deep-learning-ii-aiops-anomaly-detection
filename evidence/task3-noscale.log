@@ -1,0 +1,11 @@
+clean test windows: 3384 of 3968
+
+== training lstm (51525 parameters) ==
+epoch 01 train=14003.8695 val=11676.1761 lr=2.0e-03 max_grad_norm=820.25 time=16.5s
+epoch 02 train=12157.6243 val=10094.3549 lr=2.0e-03 max_grad_norm=822.27 time=13.0s
+epoch 03 train=10574.6751 val=8679.2654 lr=2.0e-03 max_grad_norm=764.60 time=13.1s
+
+model         params   MAE ms  per-step MAE
+persistence        0     5.41  [5.456999778747559, 5.389999866485596, 5.422999858856201, 5.3520002365112305, 5.431000232696533]
+lstm           51525    93.91  [94.16400146484375, 93.88099670410156, 94.02300262451172, 93.89299774169922, 93.61199951171875]
+saved reports/forecast_noscale.json

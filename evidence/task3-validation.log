@@ -1,0 +1,13 @@
+Persistence MAE: 5.4107 ms
+LSTM MAE: 3.8483 ms
+Improvement: 28.88%
+PASS: LSTM beats persistence
+GRU MAE: 3.8308 ms
+Improvement: 29.20%
+PASS: GRU beats persistence
+Unscaled LSTM MAE: 93.9145
+Scaled LSTM MAE: 3.8483
+PASS: Scaling troubleshooting experiment
+PASS: Exact parameter counts
+PASS: Both trained models preserved
+Task 3 OK

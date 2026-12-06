@@ -1,0 +1,5 @@
+PASS: DeepLog parameters: 55406
+PASS: Target rank: [1, 0]
+PASS: Strict greater-than rank semantics
+PASS: PAD/EOS sequence construction
+PASS: Next-event prediction shape

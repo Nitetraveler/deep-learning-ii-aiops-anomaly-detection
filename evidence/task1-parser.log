@@ -1,0 +1,5 @@
+parsed lines   : 35691
+unmatched lines: 0
+sessions       : 3000
+template counts: E1=3000 E2=2952 E3=11798 E4=7888 E5=3520 E6=2904 E7=3000 E8=437 E9=48 E10=48 E11=48 E12=48
+wrote data/events.csv (3000 sessions, 240 anomalous)

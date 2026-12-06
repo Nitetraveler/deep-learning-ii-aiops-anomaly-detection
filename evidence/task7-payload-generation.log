@@ -1,0 +1,4 @@
+serve/payload_normal.json: 60 rows ending at row 16787 (normal)
+serve/payload_spike.json: 60 rows ending at row 16409 (latency_spike)
+serve/payload_errors.json: 60 rows ending at row 17509 (error_burst)
+PASS: Valid and invalid payloads generated

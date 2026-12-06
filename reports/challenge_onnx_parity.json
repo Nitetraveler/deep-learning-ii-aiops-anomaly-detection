@@ -1,0 +1,7 @@
+{
+  "version": "1.1",
+  "recon_max_abs_diff": 5.960464477539062e-07,
+  "score_max_abs_diff": 7.450580596923828e-08,
+  "parity_data": "normal validation",
+  "batch_size": 512
+}

@@ -1,0 +1,6 @@
+{
+  "recon_max_abs_diff": 5.960464477539062e-07,
+  "score_max_abs_diff": 1.9073486328125e-06,
+  "batch_size": 512,
+  "batch_inference_ms": 56.59366800000498
+}

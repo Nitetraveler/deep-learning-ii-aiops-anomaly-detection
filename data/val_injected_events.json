@@ -1,0 +1,50 @@
+[
+  {
+    "type": "synthetic_latency_spike",
+    "feature": "latency_ms",
+    "shape": "spike",
+    "start": 168,
+    "duration": 24,
+    "magnitude_std": 7.199565828575773
+  },
+  {
+    "type": "synthetic_cpu_shift",
+    "feature": "cpu_pct",
+    "shape": "shift",
+    "start": 413,
+    "duration": 25,
+    "magnitude_std": 6.974329355030264
+  },
+  {
+    "type": "synthetic_error_burst",
+    "feature": "error_rate",
+    "shape": "spike",
+    "start": 726,
+    "duration": 31,
+    "magnitude_std": 5.499957518725749
+  },
+  {
+    "type": "synthetic_memory_ramp",
+    "feature": "mem_pct",
+    "shape": "ramp",
+    "start": 1060,
+    "duration": 28,
+    "magnitude_std": 6.4997751120559695
+  },
+  {
+    "type": "synthetic_latency_shift",
+    "feature": "latency_ms",
+    "shape": "shift",
+    "start": 1324,
+    "duration": 22,
+    "magnitude_std": 8.523520362766764
+  },
+  {
+    "type": "synthetic_cpu_ramp",
+    "feature": "cpu_pct",
+    "shape": "ramp",
+    "start": 1635,
+    "duration": 45,
+    "magnitude_std": 4.293676087577915
+  }
+]

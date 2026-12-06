@@ -1,0 +1,11 @@
+{
+  "window": 60,
+  "last_k": 5,
+  "threshold": 0.17841970950365074,
+  "features": [
+    "cpu_pct",
+    "mem_pct",
+    "latency_ms",
+    "error_rate"
+  ]
+}

@@ -1,0 +1,5 @@
+PASS: normal: score=0.064672, anomaly=False, top_feature=error_rate
+PASS: spike: score=20.261486, anomaly=True, top_feature=latency_ms
+PASS: errors: score=45.014915, anomaly=True, top_feature=error_rate
+PASS: Per-feature score decomposition
+PASS: All API acceptance checks

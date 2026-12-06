@@ -1,0 +1,141 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 558B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.6s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 74B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 54.86kB done
+#5 DONE 0.1s
+
+#4 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#4 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.1s done
+#4 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 6.29MB / 12.12MB 0.2s
+#4 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 6.29MB / 29.84MB 0.2s
+#4 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.2s done
+#4 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 17.83MB / 29.84MB 0.3s
+#4 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.5s done
+#4 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#4 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.2s done
+#4 DONE 1.9s
+
+#4 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#4 DONE 2.0s
+
+#4 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#4 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.6s done
+#4 DONE 2.6s
+
+#4 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#4 DONE 2.7s
+
+#6 [2/5] WORKDIR /app
+#6 DONE 0.3s
+
+#7 [3/5] RUN pip install --no-cache-dir     numpy==1.26.4     onnxruntime==1.18.1     fastapi==0.110.3     pydantic==2.7.4     uvicorn==0.29.0
+#7 2.841 Collecting numpy==1.26.4
+#7 2.866   Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+#7 2.980 Collecting onnxruntime==1.18.1
+#7 2.985   Downloading onnxruntime-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.3 kB)
+#7 3.055 Collecting fastapi==0.110.3
+#7 3.060   Downloading fastapi-0.110.3-py3-none-any.whl.metadata (24 kB)
+#7 3.188 Collecting pydantic==2.7.4
+#7 3.193   Downloading pydantic-2.7.4-py3-none-any.whl.metadata (109 kB)
+#7 3.235 Collecting uvicorn==0.29.0
+#7 3.238   Downloading uvicorn-0.29.0-py3-none-any.whl.metadata (6.3 kB)
+#7 3.257 Collecting coloredlogs (from onnxruntime==1.18.1)
+#7 3.261   Downloading coloredlogs-15.0.1-py2.py3-none-any.whl.metadata (12 kB)
+#7 3.274 Collecting flatbuffers (from onnxruntime==1.18.1)
+#7 3.278   Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+#7 3.300 Collecting packaging (from onnxruntime==1.18.1)
+#7 3.304   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#7 3.475 Collecting protobuf (from onnxruntime==1.18.1)
+#7 3.479   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+#7 3.495 Collecting sympy (from onnxruntime==1.18.1)
+#7 3.499   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#7 3.537 Collecting starlette<0.38.0,>=0.37.2 (from fastapi==0.110.3)
+#7 3.540   Downloading starlette-0.37.2-py3-none-any.whl.metadata (5.9 kB)
+#7 3.626 Collecting typing-extensions>=4.8.0 (from fastapi==0.110.3)
+#7 3.630   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#7 3.640 Collecting annotated-types>=0.4.0 (from pydantic==2.7.4)
+#7 3.644   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#7 4.502 Collecting pydantic-core==2.18.4 (from pydantic==2.7.4)
+#7 4.507   Downloading pydantic_core-2.18.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.5 kB)
+#7 4.531 Collecting click>=7.0 (from uvicorn==0.29.0)
+#7 4.536   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#7 4.544 Collecting h11>=0.8 (from uvicorn==0.29.0)
+#7 4.548   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#7 4.580 Collecting anyio<5,>=3.4.0 (from starlette<0.38.0,>=0.37.2->fastapi==0.110.3)
+#7 4.585   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#7 4.610 Collecting humanfriendly>=9.1 (from coloredlogs->onnxruntime==1.18.1)
+#7 4.614   Downloading humanfriendly-10.1-py2.py3-none-any.whl.metadata (9.2 kB)
+#7 4.631 Collecting mpmath<1.4,>=1.1.0 (from sympy->onnxruntime==1.18.1)
+#7 4.635   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#7 4.652 Collecting idna>=2.8 (from anyio<5,>=3.4.0->starlette<0.38.0,>=0.37.2->fastapi==0.110.3)
+#7 4.656   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#7 4.675 Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.0 MB)
+#7 4.759    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.0/18.0 MB 231.1 MB/s eta 0:00:00
+#7 4.764 Downloading onnxruntime-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.8 MB)
+#7 4.785    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 375.0 MB/s eta 0:00:00
+#7 4.790 Downloading fastapi-0.110.3-py3-none-any.whl (91 kB)
+#7 4.795 Downloading pydantic-2.7.4-py3-none-any.whl (409 kB)
+#7 4.800 Downloading uvicorn-0.29.0-py3-none-any.whl (60 kB)
+#7 4.809 Downloading pydantic_core-2.18.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+#7 4.818    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 307.9 MB/s eta 0:00:00
+#7 4.822 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#7 4.826 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#7 4.830 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#7 4.834 Downloading starlette-0.37.2-py3-none-any.whl (71 kB)
+#7 4.837 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#7 4.841 Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+#7 4.844 Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+#7 4.849 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#7 4.853 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+#7 4.859 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#7 4.882    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 322.7 MB/s eta 0:00:00
+#7 4.885 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#7 4.889 Downloading humanfriendly-10.1-py2.py3-none-any.whl (86 kB)
+#7 4.894 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#7 4.898    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 532.6 MB/s eta 0:00:00
+#7 4.902 Downloading idna-3.21-py3-none-any.whl (69 kB)
+#7 5.119 Installing collected packages: mpmath, flatbuffers, typing-extensions, sympy, protobuf, packaging, numpy, idna, humanfriendly, h11, click, annotated-types, uvicorn, pydantic-core, coloredlogs, anyio, starlette, pydantic, onnxruntime, fastapi
+#7 22.42 Successfully installed annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 coloredlogs-15.0.1 fastapi-0.110.3 flatbuffers-25.12.19 h11-0.16.0 humanfriendly-10.1 idna-3.21 mpmath-1.3.0 numpy-1.26.4 onnxruntime-1.18.1 packaging-26.4 protobuf-7.36.2 pydantic-2.7.4 pydantic-core-2.18.4 starlette-0.37.2 sympy-1.14.0 typing-extensions-4.16.0 uvicorn-0.29.0
+#7 22.42 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#7 22.49 
+#7 22.49 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#7 22.49 [notice] To update, run: pip install --upgrade pip
+#7 DONE 23.5s
+
+#8 [4/5] COPY app.py lstm_ae.onnx scaler.json ae_config.json ./
+#8 DONE 0.2s
+
+#9 [5/5] RUN useradd --system --uid 10001 svc     && chown -R svc /app
+#9 0.371 useradd warning: svc's uid 10001 is greater than SYS_UID_MAX 999
+#9 DONE 0.4s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 9.9s done
+#10 exporting manifest sha256:3644e53e65cfce1ad8b214a8caf48ba0bbbeb19cd6688fd595b4ddaf03eb8b71 0.0s done
+#10 exporting config sha256:901d717eaff2362d92bfc04e14cd05144fb12d96411e7131353645719c967b1b 0.0s done
+#10 exporting attestation manifest sha256:db9585a6f58d54a6f1b2a78d32e6250d03c4049af7ed020e9f2e434011193cb1 0.0s done
+#10 exporting manifest list sha256:55edcb233c7370ac46f0fdc43530e73c776857a1fdaca8fa6725f6aa7356896b 0.0s done
+#10 naming to docker.io/dl2/ae-scorer:1.0 done
+#10 unpacking to docker.io/dl2/ae-scorer:1.0
+#10 unpacking to docker.io/dl2/ae-scorer:1.0 5.3s done
+#10 DONE 15.4s

@@ -1,0 +1,30 @@
+Author: Tariq Hussain
+
+1. Why does GRU have approximately 3/4 of the LSTM recurrent parameters?
+
+   GRU uses three recurrent gate blocks, whereas LSTM uses
+   four. With the same input and hidden dimensions, GRU
+   therefore requires approximately 75% of the recurrent
+   parameters of LSTM. The shared linear output head
+   accounts for the small difference in the total ratio.
+
+2. Why is the error at t+5 not much larger than at t+1?
+
+   The generated latency is dominated by slowly changing
+   daily and weekly seasonality plus unpredictable white
+   noise. The underlying signal changes little over five
+   minutes, so the irreducible noise dominates forecast
+   errors at both horizons.
+
+3. Which line prevents exploding gradients?
+
+   torch.nn.utils.clip_grad_norm_(model.parameters(), clip)
+
+   This clips the total gradient norm before the optimiser
+   updates model parameters. max_grad_norm records the
+   largest pre-clipping gradient norm observed during an
+   epoch, indicating the severity of gradient excursions.
+
+Measured task3-training maximum pre-clipping gradient norm: 1.32
+
+Measured task3-noscale maximum pre-clipping gradient norm: 822.27

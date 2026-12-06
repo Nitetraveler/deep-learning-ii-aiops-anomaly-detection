@@ -1,0 +1,16 @@
+splits      : train=14112 val=2016 test=4032 (test starts at row 16128)
+anomalous points per split: 0 0 200
+forecast X/y: train (14048, 60, 4) (14048, 5) | val (1952, 60, 4) | test (3968, 60, 4)
+autoenc X   : train (14053, 60, 4) | val (1957, 60, 4) | test (3973, 60, 4)
+window/target alignment: OK
+scaler mean (train only): [ 41.078  60.078 121.23    1.032]
+scaler mean (ALL data)  : [ 40.145  60.048 120.316   1.004]
+PASS: Training-only scaling
+PASS: Chronological split isolation
+PASS: No test-data leakage
+PASS: Writable float32 window copies
+PASS: Original synthetic window test
+(6, 3, 2) (6, 2) (8, 3, 2) float32 [7.0, 9.0] [1.0, 3.0, 5.0]
+PASS: Session splits: 1800 / 600 / 600
+PASS: No overlapping session IDs
+Task 2 OK

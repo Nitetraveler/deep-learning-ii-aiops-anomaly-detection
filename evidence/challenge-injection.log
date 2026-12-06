@@ -1,0 +1,9 @@
+synthetic_latency_spike: start=168, duration=24, magnitude=7.20 std
+synthetic_cpu_shift: start=413, duration=25, magnitude=6.97 std
+synthetic_error_burst: start=726, duration=31, magnitude=5.50 std
+synthetic_memory_ramp: start=1060, duration=28, magnitude=6.50 std
+synthetic_latency_shift: start=1324, duration=22, magnitude=8.52 std
+synthetic_cpu_ramp: start=1635, duration=45, magnitude=4.29 std
+PASS: Six synthetic incidents generated
+PASS: Validation-only source
+PASS: Injected points: 175

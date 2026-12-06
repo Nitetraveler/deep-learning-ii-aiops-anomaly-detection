@@ -1,0 +1,41 @@
+epoch 01 train=0.4373 val=0.0989 lr=3.9e-03 max_grad_norm=0.61 time=2.3s
+epoch 02 train=0.1012 val=0.0909 lr=3.9e-03 max_grad_norm=0.13 time=1.4s
+epoch 03 train=0.0960 val=0.0890 lr=3.9e-03 max_grad_norm=0.06 time=1.4s
+epoch 04 train=0.0934 val=0.0875 lr=3.9e-03 max_grad_norm=0.09 time=3.3s
+epoch 05 train=0.0903 val=0.0863 lr=3.9e-03 max_grad_norm=0.08 time=1.4s
+epoch 06 train=0.0872 val=0.0849 lr=3.9e-03 max_grad_norm=0.11 time=1.6s
+epoch 07 train=0.0842 val=0.0827 lr=3.9e-03 max_grad_norm=0.12 time=1.5s
+epoch 08 train=0.0825 val=0.0810 lr=3.9e-03 max_grad_norm=0.09 time=1.4s
+epoch 09 train=0.0813 val=0.0806 lr=3.9e-03 max_grad_norm=0.09 time=1.5s
+epoch 10 train=0.0804 val=0.0798 lr=3.9e-03 max_grad_norm=0.10 time=1.5s
+epoch 11 train=0.0797 val=0.0789 lr=3.9e-03 max_grad_norm=0.11 time=3.1s
+epoch 12 train=0.0791 val=0.0783 lr=3.9e-03 max_grad_norm=0.10 time=1.5s
+epoch 13 train=0.0785 val=0.0779 lr=3.9e-03 max_grad_norm=0.08 time=1.4s
+epoch 14 train=0.0781 val=0.0776 lr=3.9e-03 max_grad_norm=0.12 time=1.5s
+epoch 15 train=0.0778 val=0.0774 lr=3.9e-03 max_grad_norm=0.09 time=1.4s
+epoch 16 train=0.0775 val=0.0770 lr=3.9e-03 max_grad_norm=0.14 time=1.6s
+epoch 17 train=0.0772 val=0.0770 lr=3.9e-03 max_grad_norm=0.11 time=1.5s
+epoch 18 train=0.0771 val=0.0767 lr=3.9e-03 max_grad_norm=0.14 time=3.2s
+epoch 19 train=0.0769 val=0.0768 lr=3.9e-03 max_grad_norm=0.14 time=1.5s
+epoch 20 train=0.0767 val=0.0764 lr=3.9e-03 max_grad_norm=0.12 time=1.4s
+{
+  "version": "1.1",
+  "window": 60,
+  "features": [
+    "cpu_pct",
+    "mem_pct",
+    "latency_ms",
+    "error_rate"
+  ],
+  "hidden": 16,
+  "latent": 8,
+  "lr": 0.0039041725427712065,
+  "last_k": 5,
+  "q": 99.9,
+  "threshold": 0.21919076025488002,
+  "selected_trial": 9,
+  "parameters": 3276
+}
+PASS: Winning configuration retrained
+PASS: Threshold calibrated on normal validation
+PASS: No real test rows accessed

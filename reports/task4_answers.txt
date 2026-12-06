@@ -1,0 +1,3 @@
+Author: Tariq Hussain
+
+I would initially ship the prescribed 99.5th percentile threshold because it balances sensitivity against alert fatigue using scores calibrated exclusively on normal validation data. In this synthetic evaluation it detected 6/6 incidents with F1=0.710 and 11 false-alarm episodes; future threshold changes should be calibrated on independent validation telemetry rather than the test set.

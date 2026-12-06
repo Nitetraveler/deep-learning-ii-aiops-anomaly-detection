@@ -1,0 +1,5 @@
+Percentile  Threshold  Precision   Recall       F1   Detected  False alarms
+      99.0     0.1676      0.560    0.905    0.692    6/6                21
+      99.5     0.1784      0.589    0.895    0.710    6/6                11
+      99.9     0.2143      0.633    0.870    0.733    6/6                 3
+PASS: Threshold sensitivity verified

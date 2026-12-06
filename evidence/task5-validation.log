@@ -1,0 +1,13 @@
+PASS: Validation-selected k: 5
+PASS: Test precision: 1.0
+PASS: Test recall: 1.0
+PASS: Test F1: 1.0
+PASS: Normal false-positive rate: 0.0
+Recall auth_failure: 1.000
+Recall checksum: 1.000
+Recall disk_error: 1.000
+Recall out_of_order: 1.000
+Recall timeout: 1.000
+PASS: All 600 test predictions preserved
+PASS: Trained DeepLog model preserved
+Task 5 OK

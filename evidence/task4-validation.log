@@ -1,0 +1,9 @@
+PASS: Incidents detected: 6 / 6
+PASS: Point-wise precision: 0.5888
+PASS: Point-wise recall: 0.895
+PASS: Point-wise F1: 0.7103
+PASS: False-alarm episodes: 11
+PASS: Validation-only threshold: 0.17841970950365074
+PASS: Production percentile: 99.5
+PASS: Streaming window alignment
+Task 4 OK

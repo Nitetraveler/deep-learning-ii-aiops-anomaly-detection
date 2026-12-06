@@ -1,0 +1,2 @@
+metrics: 20160 rows, 200 anomalous points in 6 incidents -> data/metrics.csv
+logs:    3000 sessions (240 anomalous), 35691 lines -> data/app.log

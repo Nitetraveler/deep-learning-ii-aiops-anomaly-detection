@@ -1,0 +1,15 @@
+Python: 3.12.3
+PASS: torch 2.3.1+cpu
+PASS: numpy 1.26.4
+PASS: pandas 2.2.2
+PASS: scikit-learn 1.5.1
+PASS: onnx 1.16.1
+PASS: onnxruntime 1.18.1
+PASS: matplotlib 3.9.2
+PASS: contourpy 1.3.1
+PASS: CPU-only PyTorch
+PASS: PyTorch threads: 2
+PASS: LSTM forward operation
+PASS: PyTorch and NumPy interoperability
+PASS: ONNX Runtime CPU provider
+PASS: Complete Python stack operational

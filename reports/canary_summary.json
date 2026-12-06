@@ -1,0 +1,20 @@
+{
+  "v10": {
+    "requests": 26,
+    "incident_windows_detected": 6,
+    "normal_windows_flagged": 0,
+    "mean_ms": 10.90992307692308,
+    "p50_ms": 10.285,
+    "p95_ms": 15.3595,
+    "max_ms": 16.838
+  },
+  "v11": {
+    "requests": 26,
+    "incident_windows_detected": 6,
+    "normal_windows_flagged": 0,
+    "mean_ms": 10.056807692307691,
+    "p50_ms": 8.1175,
+    "p95_ms": 18.07575,
+    "max_ms": 20.897
+  }
+}
